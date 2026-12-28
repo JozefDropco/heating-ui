@@ -5,6 +5,8 @@
     <q-checkbox v-model="isRainy" disable label="Dážď"/>
     <br/>
     <q-checkbox v-model="pumpRunning" disable label="Pumpa beží"/>
+    <br/>
+    <q-checkbox v-model="wellWaterLevel" disable label="Málo vody v studni"/>
   </div>
 </template>
 
@@ -21,6 +23,7 @@ export default Vue.extend({
       warmEnough: false,
       isRainy: false,
       pumpRunning: false,
+      wellWaterLevel: false,
       refreshIntervalId: null,
     }
   },
@@ -31,6 +34,7 @@ export default Vue.extend({
             this.warmEnough = response.data['warmEnough'];
             this.isRainy = response.data['isRainy'];
             this.pumpRunning = response.data['pumpRunning'];
+            this.wellWaterLevel = response.data['wellWaterLevel'];
           })
           .catch(error => {
             // eslint-disable-next-line

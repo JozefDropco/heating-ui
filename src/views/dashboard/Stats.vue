@@ -14,9 +14,9 @@
     <q-datetime v-if="manual" v-model="toDate" float-label="Do dátumu" type="date" @change="loadCurrentState"
                 :first-day-of-week="1"/>
     <br/>
-    <q-table title="Teploty" :columns="tempColumns" no-data-label="Teploty neboli namerané" :data="tempData"/>
+    <q-table title="Teploty" :columns="tempColumns" no-data-label="Teploty neboli namerané" :data="tempData" :rows-per-page-options="[0]"/>
     <br/>
-    <q-table title="Vstup/Výstup" :columns="portColumns" no-data-label="Žiadne štatistiky" :data="portsData"/>
+    <q-table title="Vstup/Výstup" :columns="portColumns" no-data-label="Žiadne štatistiky" :data="portsData" :rows-per-page-options="[0]"/>
   </div>
 </template>
 

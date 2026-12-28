@@ -30,7 +30,7 @@ export default Vue.extend({
     return {
       date: new Date(),
       logLevel: "INFO",
-      numberOfLines: "15",
+      numberOfLines: "250",
       messages: [],
       logLevels: [
         {
@@ -48,20 +48,28 @@ export default Vue.extend({
       ],
       numberOfLinesOptions: [
         {
-          label: '15',
-          value: "15"
-        }, {
-          label: '50',
-          value: "50"
-        },
-        {
           label: '100',
-          value: '100'
-        },
-        {
+          value: "100"
+        }, {
           label: '150',
           value: "150"
-        }
+        },
+        {
+          label: '200',
+          value: '200'
+        },
+        {
+          label: '250',
+          value: "250"
+        },
+                 {
+                   label: '500',
+                   value: "500"
+                 },
+                          {
+                            label: '1000',
+                            value: "1000"
+                          }
       ],
       refreshIntervalId: null,
     }
